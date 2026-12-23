@@ -111,9 +111,7 @@ Each step is also available on its own, as [`BradleyTerry`](src/main/scala/Bradl
 
 ## 🤝 Contributing
 
-Dike is developed as part of a larger private project, of which this repository is an automatically synchronised
-mirror (by [GitHub Graph](https://github.com/SgtSwagrid/github-graph)), so changes made here directly would be overwritten.
-Issues are very welcome; for anything more, please open an issue first.
+Issues and pull requests are very welcome; for anything large, please open an issue first.
 
 ## 👁️ See also
 
