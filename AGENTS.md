@@ -45,10 +45,10 @@ See [README.md](README.md) for usage.
 ### Where this code lives
 
 Dike is developed here: make every change in this repository, by pull request. The shared configuration (workflows,
-Scalafmt, IDE settings, `project/plugins-*.sbt`, `LICENSE.md`, `CONTRIBUTING.md`) is synced into it from
+Scalafmt, IDE settings, `project/plugins-*.sbt`, `LICENSE.md`, `.github/CONTRIBUTING.md`) is synced into it from
 [Scala Library Config](https://github.com/SgtSwagrid/scala-library-config) by
 [GitHub Graph](https://github.com/SgtSwagrid/github-graph), which overwrites local edits, so change those files there.
-`build.sbt`, `release.sbt`, `project/Dependencies.scala`, `README.md`, this file and the sources belong to the library.
+`build.sbt`, `project/Dependencies.scala`, `README.md`, this file and the sources belong to the library.
 
 Other projects build it from source, at the commit of `main` their own build names, so a change one of them needs
 reaches it once it is on `main` here and their commit is moved there. A release is only needed to publish it.
@@ -68,8 +68,6 @@ reaches it once it is on `main` here and their commit is moved there. A release 
 
 - When the user asks for help with a compilation or type error, start by running `sbt compile` to see the error for yourself.
   If there are many errors, making it unclear which one the user is referring to, ask them to clarify, and then focus only on that issue.
-- IntelliJ MCP integration is active. When a request seems to implicitly refer to something the user is looking at, always check
-  `mcp__ide__getDiagnostics` first to see which file(s) are open and get associated diagnostics (errors, warnings, and info hints with line numbers).
 
 #### Testing
 
