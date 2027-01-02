@@ -55,8 +55,8 @@ reaches it once it is on `main` here and their commit is moved there. A release 
 
 ### Build
 
-- The root project `dike` is the library itself, published as `dike`. Its id is the library's name because the private
-  project includes this build by reference (`ProjectRef(file("dike"), "dike")`), alongside projects of its own.
+- The root project `dike` is the library itself, published as `dike`. Its id is the library's name because a build
+  that includes this one by reference names the project by it (`Sources.project("SgtSwagrid/dike", …, "dike")`).
 - The library must never depend on anything in the project that includes it.
 - Cats Effect is a test dependency only: the suites judge in `IO` (`munit-cats-effect`), but the library asks nothing
   of `F` beyond `MonadThrow` and `Parallel`.
